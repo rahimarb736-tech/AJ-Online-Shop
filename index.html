@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="AJ Online Shop — premium 3D shopping experience">
+  <title>AJ Online Shop — Beyond Shopping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>✦ AJ MEMBER WEEK</span>
+    <p>ပထမဆုံးဝယ်ယူမှုအတွက် အထူးလျှော့ဈေးများ</p>
+    <a href="#products">အခုပဲကြည့်မယ် <b>↗</b></a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AJ Online Shop home">
+      <span class="brand-mark">AJ<span>.</span></span>
+      <span class="brand-copy"><strong>AJ ONLINE SHOP</strong><small>BEYOND SHOPPING</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#">ပင်မစာမျက်နှာ</a>
+      <a href="#products">ဆိုင်ဝယ်ရန်</a>
+      <a href="#collections">Collection</a>
+      <a href="#about">ကျွန်ုပ်တို့အကြောင်း</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" aria-label="Search" id="searchToggle">⌕</button>
+      <button class="icon-btn" aria-label="Wishlist" id="wishlistJump">♡<i id="wishCount">0</i></button>
+      <button class="icon-btn bag-btn" aria-label="Shopping bag" id="cartOpen">▱<i id="cartCount">0</i></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel">
+    <input id="searchInput" type="search" placeholder="ပစ္စည်းအမည်ဖြင့် ရှာဖွေပါ...">
+    <span>Enter နှိပ်ပါ</span>
+  </div>
+
+  <nav class="category-nav" aria-label="Shop categories">
+    <a href="#products" data-category="all" class="cat-link selected">အားလုံး</a>
+    <a href="#products" data-category="fashion" class="cat-link">Fashion</a>
+    <a href="#products" data-category="tech" class="cat-link">Electronics</a>
+    <a href="#products" data-category="living" class="cat-link">Home & Living</a>
+    <a href="#products" data-category="beauty" class="cat-link">Beauty</a>
+    <span class="category-note">CURATED FOR YOUR EVERYDAY</span>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> THE NEW SHOPPING EXPERIENCE</div>
+        <h1>သင့်စတိုင်ကို<br><em>အသစ်တစ်ဖန်</em><br>ဖန်တီးလိုက်ပါ။</h1>
+        <p>ရွေးချယ်ထားတဲ့ အရည်အသွေးမြင့်ပစ္စည်းတွေကို တစ်နေရာတည်းမှာ ရှာဖွေဝယ်ယူလိုက်ပါ။</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#products">ပစ္စည်းများကြည့်ရန် <span>↗</span></a>
+          <a class="text-link" href="#collections">Collection ကြည့်ရန် <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack"><span>A</span><span>J</span><span>+</span></div>
+          <div><strong>သင့်အတွက် ရွေးချယ်ထားသည်</strong><small>Quality • Style • Value</small></div>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="3D featured product display">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-label label-top">NEW ARRIVAL <b>✦</b></div>
+        <div class="product-platform"></div>
+        <div class="hero-product">
+          <div class="product-shadow"></div>
+          <div class="showcase-bag">
+            <div class="bag-handle"></div><div class="bag-front">
+              <span class="bag-logo">AJ<span>.</span></span>
+              <span class="bag-line"></span><small>EVERYDAY<br>ESSENTIALS</small>
+            </div>
+            <div class="bag-side"></div><div class="bag-top"></div>
+          </div>
+          <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div>
+        </div>
+        <div class="floating-label label-bottom"><span>01 / 04</span><b>EDITOR'S PICK</b></div>
+        <div class="hero-price"><small>FEATURED COLLECTION</small><strong>AJ Essentials</strong><span>DISCOVER THE DIFFERENCE ↗</span></div>
+      </div>
+      <div class="hero-index">01 — 04</div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>✧</span><strong>ရွေးချယ်ထားသောပစ္စည်းများ</strong><small>Quality first</small></div>
+      <div><span>◇</span><strong>လုံခြုံစိတ်ချရသော ဝယ်ယူမှု</strong><small>Shop with confidence</small></div>
+      <div><span>↗</span><strong>အဆင်ပြေသော ပို့ဆောင်မှု</strong><small>Delivery made easy</small></div>
+      <div><span>♡</span><strong>Customer ကို ဦးစားပေး</strong><small>Here for you</small></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span></span> THE AJ SELECTION</div><h2>လူကြိုက်များတဲ့ <em>ပစ္စည်းများ</em></h2><p>သင့်နေ့စဉ်ဘဝအတွက် အကောင်းဆုံးရွေးချယ်မှုများ</p></div>
+        <a class="view-all" href="#products">ပစ္စည်းအားလုံး <span>↗</span></a>
+      </div>
+      <div class="shop-layout">
+        <aside class="filters">
+          <div class="filter-title">FILTER <span>＋</span></div>
+          <div class="filter-group"><h3>အမျိုးအစား</h3>
+            <button class="filter-cat active" data-category="all">အားလုံး <span>08</span></button>
+            <button class="filter-cat" data-category="fashion">Fashion <span>02</span></button>
+            <button class="filter-cat" data-category="tech">Electronics <span>02</span></button>
+            <button class="filter-cat" data-category="living">Home & Living <span>02</span></button>
+            <button class="filter-cat" data-category="beauty">Beauty <span>02</span></button>
+          </div>
+          <div class="filter-group"><h3>ဈေးနှုန်းအလိုက်</h3>
+            <div class="price-value"><span>အများဆုံးဈေး</span><strong id="priceValue">500,000 Ks</strong></div>
+            <input type="range" min="100000" max="500000" step="10000" value="500000" id="priceRange">
+          </div>
+          <div class="filter-note"><span>✦</span><p>AJ မှာ သင့်အတွက် သေချာရွေးချယ်ထားတဲ့ ပစ္စည်းတွေကိုသာ ဖော်ပြပေးထားပါတယ်။</p></div>
+        </aside>
+        <div class="product-area">
+          <div class="product-toolbar">
+            <span id="resultCount">ပစ္စည်း ၈ မျိုး</span>
+            <select id="sortSelect" aria-label="Sort products"><option value="featured">အကြံပြုထားသည်</option><option value="low">ဈေးနှုန်း အနိမ့်မှအမြင့်</option><option value="high">ဈေးနှုန်း အမြင့်မှအနိမ့်</option></select>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection-banner" id="collections">
+      <div class="collection-art">
+        <div class="disc disc-one"></div><div class="disc disc-two"></div><div class="mini-cube"></div>
+        <span class="collection-stamp">AJ<br>SELECT</span>
+      </div>
+      <div class="collection-copy"><div class="eyebrow"><span></span> LIMITED EDITION</div><h2>Less ordinary.<br><em>More you.</em></h2><p>သင့်ကိုယ်ပိုင်စတိုင်နဲ့ ကိုက်ညီမယ့် collection အသစ်တွေကို ရှာဖွေလိုက်ပါ။</p><a class="btn btn-light" href="#products">Explore collection <span>↗</span></a></div>
+      <span class="collection-number">COLLECTION  —  2026</span>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-heading"><div class="eyebrow dark"><span></span> WHY AJ ONLINE SHOP</div><h2>ဝယ်ယူမှုတိုင်းမှာ<br><em>ယုံကြည်မှုရှိစေဖို့။</em></h2></div>
+      <div class="about-text"><p>AJ Online Shop ရဲ့ ရည်ရွယ်ချက်က ပစ္စည်းဝယ်ယူရတာကို ရိုးရှင်း၊ လှပပြီး အဆင်ပြေစေဖို့ပါ။ ပစ္စည်းအရည်အသွေးနဲ့ Customer အတွေ့အကြုံကို အဓိကထားပါတယ်။</p><a class="text-link dark-link" href="#products">စတင်လေ့လာရန် <span>→</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div><a class="brand footer-brand" href="#"><span class="brand-mark">AJ<span>.</span></span><span class="brand-copy"><strong>AJ ONLINE SHOP</strong><small>BEYOND SHOPPING</small></span></a><p>Everyday essentials. Elevated.</p></div>
+      <div><h4>SHOP</h4><a href="#products">ပစ္စည်းအားလုံး</a><a href="#collections">Collection</a><a href="#products">အသစ်ရောက်ပစ္စည်း</a></div>
+      <div><h4>HELP</h4><a href="#about">ကျွန်ုပ်တို့အကြောင်း</a><a href="mailto:hello@ajonlineshop.example">ဆက်သွယ်ရန်</a><a href="#about">မေးလေ့ရှိသောမေးခွန်းများ</a></div>
+      <div class="newsletter"><h4>AJ UPDATES</h4><p>ပစ္စည်းအသစ်များနဲ့ အထူးအစီအစဉ်များကို သိရှိနိုင်ရန်</p><form id="newsletterForm"><input type="email" placeholder="Email address" required><button aria-label="Subscribe">→</button></form><small id="newsletterMessage"></small></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 AJ ONLINE SHOP. ALL RIGHTS RESERVED.</span><span>MADE FOR A BETTER SHOPPING EXPERIENCE ✦</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><div><small>YOUR SELECTION</small><h3>Shopping Bag <span id="drawerCount">(0)</span></h3></div><button id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">သင့် Shopping Bag ထဲမှာ ပစ္စည်းမရှိသေးပါ။</div></div>
+    <div class="drawer-bottom"><div class="subtotal"><span>စုစုပေါင်း</span><strong id="cartTotal">0 Ks</strong></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">ဝယ်ယူမှုဆက်လုပ်ရန် <span>↗</span></button><small>Demo version — အမှန်တကယ်ငွေပေးချေမှု မချိတ်ဆက်ရသေးပါ။</small></div>
+  </aside>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
